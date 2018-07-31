@@ -1,1 +1,1 @@
-Welcome to the mortar-privileged-remote-app wiki!
+Welcome to the https://github.com/Cristie/mortar-privileged-remote-app[mortar-privileged-remote-app] Wiki.
